@@ -1,13 +1,43 @@
-<!DOCTYPE html>
-<html lang="">
+<!doctype html>
+<html lang="id">
   <head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="/favicon.ico">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vite App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wayan Aditia - Retro Portfolio</title>
+    <link href="src/input.css" rel="stylesheet" />
+
+    <!-- Import Font Retro dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+
+  <body class="bg-[url('/img/ungu2.gif')] bg-cover bg-center min-h-screen flex flex-col justify-center items-center gap-8 p-4 text-white">
+    <!-- Teks di Atas -->
+    <div class="text-center flex flex-col items-center gap-3">
+      <span class="font-retro text-xs md:text-sm bg-purple-900/80 border-2 border-white px-3 py-1 tracking-widest uppercase retro-shadow"> ★ Welcome to my world ★ </span>
+
+      <button class="font-retro bg-yellow-300 text-black border-4 border-black px-6 py-3 shadow-[0_6px_0_#000] active:translate-y-1.5 active:shadow-none transition-all cursor-pointer">PLAY</button>
+
+      <h1 class="font-retro text-2xl md:text-4xl text-yellow-300 retro-text-shadow leading-relaxed mt-2">WAYAN ADITIA</h1>
+
+      <p class="font-pixel-body text-xl md:text-2xl text-purple-100 bg-black/50 px-4 py-1 border-2 border-white/70">&gt; Web Developer &amp; IT Enthusiast</p>
+    </div>
+
+    <!-- Deretan Ikon & GIF Kucing -->
+    <div class="flex flex-wrap justify-center items-center gap-6">
+      <!-- GitHub sebagai keycap -->
+      <a href="https://github.com/wayanaditia12" target="_blank" class="btn-keycap p-3">
+        <img src="img/github.png" alt="GitHub" class="w-16 h-16 md:w-20 md:h-20 object-cover" />
+      </a>
+
+      <!-- Kucing GIF tetap di tengah -->
+      <img src="img/cat6.gif" alt="Kucing bergerak" class="p-1 w-40 h-40 md:w-48 md:h-48 object-cover" />
+
+      <!-- LinkedIn sebagai keycap -->
+      <a href="https://www.linkedin.com/in/wayan-aditia-12345678/" target="_blank" class="btn-keycap btn-keycap-purple p-3">
+        <img src="img/linkedin.png" alt="LinkedIn" class="w-16 h-16 md:w-20 md:h-20 object-cover" />
+      </a>
+    </div>
   </body>
 </html>

@@ -1,1 +1,105 @@
 @import "tailwindcss";
+
+.btn-retro-3d {
+  font-family: "Press Start 2P", cursive;
+  display: inline-block;
+  padding: 14px 24px;
+  font-size: 14px;
+  color: #1f2937;
+  background-color: #fde047; /* Kuning retro */
+  border: 4px solid #000000;
+  /* Bayangan kaku sebagai ketebalan 3D */
+  box-shadow: 0 6px 0 0 #a16207, 0 10px 0 0 #000000;
+  transition: all 0.1s ease;
+  cursor: pointer;
+}
+
+/* Efek saat cursor di atas tombol */
+.btn-retro-3d:hover {
+  background-color: #fef08a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 #a16207, 0 12px 0 0 #000000;
+}
+
+/* Efek "ditekan" saat diklik */
+.btn-retro-3d:active {
+  transform: translateY(6px);
+  box-shadow: 0 0px 0 0 #a16207, 0 4px 0 0 #000000;
+}
+
+
+ .font-retro {
+        font-family: "Press Start 2P", cursive;
+      }
+      .font-pixel-body {
+        font-family: "VT323", monospace;
+      }
+      .retro-shadow {
+        box-shadow: 4px 4px 0px #000000;
+      }
+      .retro-shadow:hover {
+        box-shadow: 2px 2px 0px #000000;
+        transform: translate(2px, 2px);
+      }
+      .retro-text-shadow {
+        text-shadow: 4px 4px 0px #3b0764;
+      }
+
+      .btn-keycap {
+  font-family: "Press Start 2P", cursive;
+  font-size: 13px;
+  color: #1f2937;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+
+  /* Permukaan atas keycap */
+  background: linear-gradient(180deg, #f3f4f6 0%, #e5e7eb 100%);
+  border: 2px solid #9ca3af;
+  border-radius: 8px;
+
+  /* Efek ketebalan sisi samping & bawah khas keycap */
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.9), /* kilap tepi atas */
+    0 6px 0 #9ca3af,                         /* sisi bawah tombol */
+    0 8px 0 #4b5563,                         /* bayangan dasar */
+    0 12px 16px rgba(0, 0, 0, 0.35);         /* bayangan di lantai/background */
+
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn-keycap:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #f3f4f6 100%);
+}
+
+/* Saat ditekan: tombol turun dan ketebalan sisi bawah berkurang */
+.btn-keycap:active {
+  transform: translateY(5px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.6),
+    0 1px 0 #9ca3af,
+    0 3px 0 #4b5563,
+    0 4px 8px rgba(0, 0, 0, 0.35);
+}
+.btn-keycap-purple {
+  color: #ffffff;
+  background: linear-gradient(180deg, #a855f7 0%, #7e22ce 100%);
+  border-color: #581c87;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.35),
+    0 6px 0 #581c87,
+    0 8px 0 #3b0764,
+    0 12px 16px rgba(0, 0, 0, 0.45);
+}
+
+.btn-keycap-purple:active {
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.2),
+    0 1px 0 #581c87,
+    0 3px 0 #3b0764,
+    0 4px 8px rgba(0, 0, 0, 0.45);
+}
+
